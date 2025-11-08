@@ -1,0 +1,50 @@
+title,company,location,mode,stipend_min,stipend_max,duration_weeks,posted_at,description,tags,rating,source_url
+Software Development Intern,Google,Bangalore,On-site,50000,80000,12,2024-10-15,Work on cutting-edge software projects with experienced engineers. Build scalable systems and learn best practices.,Python;Java;Algorithms;System Design,4.8,https://careers.google.com
+Machine Learning Intern,Microsoft,Hyderabad,Hybrid,45000,70000,10,2024-10-20,Develop ML models for cloud services. Work with Azure ML and TensorFlow.,Machine Learning;Python;TensorFlow;Azure,4.7,https://careers.microsoft.com
+Frontend Developer Intern,Flipkart,Bangalore,On-site,30000,50000,8,2024-10-25,Build responsive web interfaces using React and modern JavaScript.,React;JavaScript;CSS;UI/UX,4.5,https://www.flipkart.com/careers
+Data Science Intern,Amazon,Remote,Remote,40000,60000,12,2024-10-18,Analyze large datasets and build predictive models for e-commerce.,Python;SQL;Machine Learning;Statistics,4.6,https://amazon.jobs
+Backend Engineer Intern,Zomato,Pune,On-site,35000,55000,10,2024-10-22,Design and implement RESTful APIs using Node.js and MongoDB.,Node.js;MongoDB;REST API;Express,4.3,https://www.zomato.com/careers
+Mobile App Developer Intern,Swiggy,Bangalore,On-site,32000,52000,8,2024-10-28,Develop mobile applications for food delivery platform using React Native.,React Native;JavaScript;Mobile Development,4.4,https://careers.swiggy.com
+Full Stack Developer Intern,PayTM,Noida,Hybrid,38000,58000,12,2024-10-12,Work on both frontend and backend of payment systems.,React;Node.js;PostgreSQL;AWS,4.2,https://paytm.com/careers
+DevOps Intern,Atlassian,Bangalore,Remote,42000,65000,10,2024-10-30,Automate infrastructure and deployment pipelines using Docker and Kubernetes.,Docker;Kubernetes;AWS;CI/CD,4.6,https://www.atlassian.com/company/careers
+UI/UX Design Intern,Adobe,Noida,Hybrid,30000,45000,8,2024-10-17,Create beautiful user interfaces and experiences for creative tools.,Figma;UI/UX;Design Systems;Prototyping,4.7,https://adobe.com/careers
+Cybersecurity Intern,Cisco,Bangalore,On-site,40000,62000,12,2024-10-19,Implement security measures and conduct vulnerability assessments.,Cybersecurity;Network Security;Python;Penetration Testing,4.5,https://jobs.cisco.com
+AI Research Intern,NVIDIA,Pune,Hybrid,55000,85000,12,2024-10-14,Research and develop AI algorithms for graphics and autonomous systems.,Deep Learning;PyTorch;Computer Vision;CUDA,4.9,https://www.nvidia.com/en-us/about-nvidia/careers
+Cloud Engineer Intern,IBM,Bangalore,Remote,38000,60000,10,2024-10-21,Build cloud-native applications on IBM Cloud platform.,Cloud Computing;Kubernetes;Docker;Python,4.4,https://www.ibm.com/employment
+Data Analyst Intern,Uber,Hyderabad,Hybrid,35000,55000,8,2024-10-26,Analyze rider and driver data to improve platform efficiency.,SQL;Python;Tableau;Data Analysis,4.3,https://www.uber.com/careers
+Game Developer Intern,EA Sports,Remote,Remote,40000,65000,12,2024-10-16,Develop game features using Unity and C#.,Unity;C#;Game Development;3D Graphics,4.5,https://www.ea.com/careers
+Blockchain Developer Intern,Polygon,Remote,Remote,45000,75000,10,2024-10-23,Build decentralized applications on blockchain.,Solidity;Ethereum;Web3;Smart Contracts,4.6,https://polygon.technology/careers
+iOS Developer Intern,Apple,Bangalore,On-site,50000,80000,12,2024-10-11,Create iOS applications using Swift and SwiftUI.,Swift;SwiftUI;iOS Development;Xcode,4.8,https://www.apple.com/careers
+Android Developer Intern,Samsung,Noida,On-site,35000,55000,10,2024-10-24,Develop Android apps for Samsung devices.,Kotlin;Android;Java;Android Studio,4.4,https://www.samsung.com/in/about-us/careers
+Quality Assurance Intern,Salesforce,Bangalore,Hybrid,32000,50000,8,2024-10-27,Test software applications and ensure quality standards.,Testing;Selenium;Java;Automation,4.3,https://www.salesforce.com/company/careers
+Business Analyst Intern,Accenture,Mumbai,On-site,28000,45000,10,2024-10-29,Analyze business requirements and create documentation.,Business Analysis;SQL;Excel;Requirements Gathering,4.2,https://www.accenture.com/in-en/careers
+Product Management Intern,LinkedIn,Remote,Remote,40000,65000,12,2024-10-13,Work with product teams to define and launch features.,Product Management;Data Analysis;User Research;Agile,4.6,https://careers.linkedin.com
+Computer Vision Intern,Tesla,Bangalore,On-site,60000,90000,12,2024-10-10,Develop computer vision algorithms for autonomous driving.,Computer Vision;PyTorch;OpenCV;Deep Learning,4.9,https://www.tesla.com/careers
+NLP Engineer Intern,OpenAI,Remote,Remote,65000,100000,12,2024-10-08,Research and implement natural language processing models.,NLP;Transformers;Python;Deep Learning,5.0,https://openai.com/careers
+Site Reliability Engineer Intern,Netflix,Bangalore,Hybrid,48000,75000,10,2024-10-31,Ensure reliability and performance of streaming infrastructure.,Python;Kubernetes;Monitoring;Linux,4.7,https://jobs.netflix.com
+Database Administrator Intern,Oracle,Hyderabad,On-site,35000,55000,10,2024-11-01,Manage and optimize database systems.,SQL;Oracle DB;Database Administration;Performance Tuning,4.4,https://www.oracle.com/corporate/careers
+Embedded Systems Intern,Intel,Bangalore,On-site,42000,68000,12,2024-10-09,Develop embedded software for processors and IoT devices.,C;C++;Embedded Systems;RTOS,4.6,https://jobs.intel.com
+AR/VR Developer Intern,Meta,Remote,Remote,55000,85000,12,2024-10-07,Create immersive AR/VR experiences for social platforms.,Unity;C#;AR/VR;3D Graphics,4.8,https://www.metacareers.com
+Network Engineer Intern,Juniper Networks,Bangalore,On-site,38000,58000,10,2024-11-02,Configure and maintain network infrastructure.,Networking;Cisco;TCP/IP;Network Security,4.3,https://www.juniper.net/us/en/company/careers
+Digital Marketing Intern,Wipro,Pune,Hybrid,25000,40000,8,2024-11-03,Plan and execute digital marketing campaigns.,SEO;Social Media;Google Analytics;Content Marketing,4.1,https://careers.wipro.com
+Technical Writer Intern,Red Hat,Remote,Remote,30000,48000,10,2024-10-06,Write technical documentation for open-source projects.,Technical Writing;Documentation;Markdown;Git,4.4,https://www.redhat.com/en/jobs
+Robotics Engineer Intern,Boston Dynamics,Bangalore,On-site,52000,82000,12,2024-10-05,Design and program robots for various applications.,Robotics;ROS;Python;Control Systems,4.8,https://www.bostondynamics.com/careers
+Fintech Developer Intern,Razorpay,Bangalore,On-site,38000,60000,10,2024-11-04,Build payment processing systems and APIs.,Node.js;PostgreSQL;Payment APIs;Security,4.5,https://razorpay.com/jobs
+IoT Developer Intern,Bosch,Pune,Hybrid,35000,55000,10,2024-10-04,Develop IoT solutions for smart devices.,IoT;MQTT;Python;Embedded Systems,4.4,https://www.bosch.in/careers
+Quantum Computing Intern,IBM Research,Remote,Remote,60000,95000,12,2024-10-03,Research quantum algorithms and applications.,Quantum Computing;Qiskit;Python;Linear Algebra,4.7,https://research.ibm.com/careers
+Growth Hacker Intern,Freshworks,Chennai,On-site,30000,48000,8,2024-11-05,Drive user acquisition and retention strategies.,Growth Hacking;Analytics;A/B Testing;SQL,4.3,https://www.freshworks.com/company/careers
+Automation Engineer Intern,Siemens,Bangalore,On-site,40000,62000,10,2024-10-02,Automate industrial processes and systems.,Python;PLC Programming;Automation;Industrial IoT,4.5,https://new.siemens.com/in/en/company/jobs.html
+Compiler Engineer Intern,AMD,Hyderabad,On-site,48000,75000,12,2024-10-01,Optimize compilers for GPU and CPU architectures.,C++;Compiler Design;LLVM;Optimization,4.6,https://jobs.amd.com
+Data Engineer Intern,Walmart Labs,Bangalore,Hybrid,40000,65000,10,2024-11-06,Build data pipelines and ETL processes.,Spark;Hadoop;Python;SQL,4.4,https://careers.walmart.com
+Security Analyst Intern,McAfee,Bangalore,On-site,38000,58000,10,2024-09-30,Analyze security threats and implement countermeasures.,Security;Threat Analysis;Python;SIEM,4.3,https://www.mcafee.com/enterprise/en-us/about/careers.html
+Systems Engineer Intern,Dell,Bangalore,On-site,35000,55000,10,2024-09-29,Design and maintain IT infrastructure.,Linux;Virtualization;Storage;Networking,4.2,https://jobs.dell.com
+API Developer Intern,Stripe,Remote,Remote,50000,78000,12,2024-09-28,Build and maintain payment APIs.,REST API;Node.js;Payment Processing;Webhooks,4.7,https://stripe.com/jobs
+Graphics Engineer Intern,Valve,Remote,Remote,55000,88000,12,2024-09-27,Develop graphics rendering engines for games.,C++;OpenGL;Vulkan;Graphics Programming,4.8,https://www.valvesoftware.com/en/jobs
+Research Scientist Intern,DeepMind,Remote,Remote,70000,110000,12,2024-09-26,Conduct AI research in reinforcement learning.,Reinforcement Learning;Python;Deep Learning;Research,5.0,https://www.deepmind.com/careers
+Full Stack Engineer Intern,Shopify,Remote,Remote,42000,68000,10,2024-09-25,Build e-commerce solutions end-to-end.,Ruby;React;PostgreSQL;GraphQL,4.6,https://www.shopify.com/careers
+Video Streaming Engineer Intern,Hotstar,Mumbai,On-site,40000,62000,10,2024-09-24,Optimize video streaming and CDN infrastructure.,Video Streaming;CDN;Python;Distributed Systems,4.4,https://www.hotstar.com/in/careers
+Firmware Engineer Intern,Qualcomm,Hyderabad,On-site,45000,70000,12,2024-09-23,Develop firmware for mobile processors.,C;Embedded C;ARM;Real-time Systems,4.6,https://www.qualcomm.com/company/careers
+Performance Engineer Intern,Akamai,Bangalore,Remote,42000,65000,10,2024-09-22,Optimize performance of edge computing systems.,Performance Testing;Python;CDN;Monitoring,4.5,https://www.akamai.com/company/careers
+Smart Contract Developer Intern,Chainlink,Remote,Remote,48000,78000,12,2024-09-21,Develop and audit smart contracts.,Solidity;Ethereum;Web3;Smart Contracts,4.7,https://chain.link/careers
+VFX Artist Intern,Pixar,Remote,Remote,35000,58000,10,2024-09-20,Create visual effects for animated films.,Maya;Houdini;VFX;Animation,4.9,https://www.pixar.com/careers
+BI Developer Intern,Tableau,Bangalore,Hybrid,38000,60000,10,2024-09-19,Build business intelligence dashboards.,Tableau;SQL;Data Visualization;ETL,4.4,https://www.salesforce.com/company/careers/tableau

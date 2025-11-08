@@ -1,0 +1,51 @@
+Third-Party Header-Only Libraries
+==================================
+
+This project uses header-only libraries to minimize dependencies.
+Please download the following files:
+
+1. nlohmann/json (JSON for Modern C++)
+   Download: https://github.com/nlohmann/json/releases/download/v3.11.3/json.hpp
+   Place at: backend/src/third_party/json.hpp
+
+2. cpp-httplib (HTTP server/client)
+   Download: https://raw.githubusercontent.com/yhirose/cpp-httplib/master/httplib.h
+   Place at: backend/src/third_party/httplib.h
+
+3. Eigen (Linear algebra library)
+   Download: https://gitlab.com/libeigen/eigen/-/archive/3.4.0/eigen-3.4.0.zip
+   Extract and place the "Eigen" folder at: backend/src/third_party/eigen/
+   (The path should be: backend/src/third_party/eigen/Eigen/Dense)
+
+Quick download commands (Linux/macOS/WSL):
+------------------------------------------
+cd backend/src/third_party
+
+# Download nlohmann/json
+curl -L -o json.hpp https://github.com/nlohmann/json/releases/download/v3.11.3/json.hpp
+
+# Download cpp-httplib
+curl -L -o httplib.h https://raw.githubusercontent.com/yhirose/cpp-httplib/master/httplib.h
+
+# Download and extract Eigen
+curl -L -o eigen.zip https://gitlab.com/libeigen/eigen/-/archive/3.4.0/eigen-3.4.0.zip
+unzip eigen.zip
+mv eigen-3.4.0/Eigen ./eigen/
+rm -rf eigen-3.4.0 eigen.zip
+
+PowerShell commands (Windows):
+------------------------------
+cd backend\src\third_party
+
+# Download nlohmann/json
+Invoke-WebRequest -Uri "https://github.com/nlohmann/json/releases/download/v3.11.3/json.hpp" -OutFile "json.hpp"
+
+# Download cpp-httplib
+Invoke-WebRequest -Uri "https://raw.githubusercontent.com/yhirose/cpp-httplib/master/httplib.h" -OutFile "httplib.h"
+
+# Download and extract Eigen
+Invoke-WebRequest -Uri "https://gitlab.com/libeigen/eigen/-/archive/3.4.0/eigen-3.4.0.zip" -OutFile "eigen.zip"
+Expand-Archive -Path "eigen.zip" -DestinationPath "."
+Move-Item -Path "eigen-3.4.0\Eigen" -Destination "eigen\"
+Remove-Item -Recurse -Force "eigen-3.4.0"
+Remove-Item "eigen.zip"
